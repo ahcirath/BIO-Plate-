@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BIO-PLATE | Pre-Order</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="logo-block">
+      <div class="logo-mark" aria-hidden="true">
+        <span class="logo-dot"></span>
+        <span class="logo-line"></span>
+      </div>
+      <div>
+        <p class="brand-label">BIO-PLATE</p>
+        <p class="brand-subtitle">Biology Plate Pre-Order</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-content">
+    <section class="hero-card">
+      <div class="product-preview">
+        <div class="image-frame">
+          <svg viewBox="0 0 220 220" class="plate-art" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="110" cy="110" r="96" fill="#e7f6e7" stroke="#2c6f3c" stroke-width="10" />
+            <path d="M58 110c0-30 24-54 54-54s54 24 54 54-24 54-54 54-54-24-54-54Z" fill="#b5e0b5" />
+            <path d="M70 100c18-22 42-18 57-14" stroke="#2c6f3c" stroke-width="8" stroke-linecap="round" fill="none" />
+            <path d="M150 115c-24 14-50 8-67 2" stroke="#2c6f3c" stroke-width="8" stroke-linecap="round" fill="none" />
+            <text x="50%" y="112" text-anchor="middle" fill="#1f4f2b" font-size="24"
+              font-family="Segoe UI, sans-serif"></text>
+          </svg>
+        </div>
+        <div class="product-labels">
+          <span class="product-name">BIO-PLATE</span>
+          <p class="product-type">Product name: Biology plate</p>
+        </div>
+      </div>
+      <div class="product-info">
+        <h1>Sell Plate for Biology Students</h1>
+        <p>Order high-quality biology sample plates designed for study, display, or biology practice. Choose a bundle
+          and pay safely with QR code.</p>
+        <div class="price-list">
+          <div class="price-row">
+            <span>5 plates</span>
+            <strong>$2.50</strong>
+          </div>
+          <div class="price-row">
+            <span>15 plates</span>
+            <strong>$8.50</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="order-panel">
+      <h2>Pre-order Now</h2>
+      <div class="order-form">
+        <label>
+          Choose quantity
+          <select id="quantity" aria-label="Quantity">
+            <option value="5">5 plates</option>
+            <option value="15">15 plates</option>
+          </select>
+        </label>
+
+        <label>
+          Redemption code
+          <input type="text" id="redeemCode" placeholder="Enter AHCIRATH" autocomplete="off" />
+        </label>
+
+        <div class="price-summary">
+          <span>Current total</span>
+          <strong id="totalPrice">$2.50</strong>
+        </div>
+
+        <button id="applyCodeButton" type="button">Apply Discount</button>
+        <button id="orderButton" type="button">Pre-order</button>
+        <div id="orderMessage" class="order-message" aria-live="polite"></div>
+      </div>
+      <p class="note">Redeem code <strong>AHCIRATH</strong> only on first use for a <strong>$0.50</strong> discount.</p>
+    </section>
+
+    <section class="payment-section">
+      <div class="payment-card">
+        <h3>Pay with QR Code</h3>
+        <div class="qr-grid">
+          <div class="qr-block">
+            <div class="qr-placeholder">
+              <svg viewBox="0 0 120 120" class="qr-art" xmlns="http://www.w3.org/2000/svg">
+                <rect width="120" height="120" fill="#ffffff" />
+                <path
+                  d="M10 10h30v30H10zM70 10h40v40H70zM10 70h30v30H10zM40 40h20v20H40zM60 70h10v10H60zM85 85h10v10H85zM85 60h10v10H85zM60 40h10v10H60z"
+                  fill="#1a1a1a" />
+              </svg>
+            </div>
+            <p>Scan to pay</p>
+          </div>
+          <div class="qr-block">
+            <div class="qr-placeholder">
+              <svg viewBox="0 0 120 120" class="qr-art" xmlns="http://www.w3.org/2000/svg">
+                <rect width="120" height="120" fill="#ffffff" />
+                <path
+                  d="M10 10h30v30H10zM70 10h40v40H70zM10 70h30v30H10zM30 40h15v15H30zM55 75h10v10H55zM80 80h10v10H80zM80 55h10v10H80zM55 35h10v10H55z"
+                  fill="#1a1a1a" />
+              </svg>
+            </div>
+            <p>Scan Telegram</p>
+          </div>
+        </div>
+        <div class="payment-details">
+          <p><strong>Email:</strong> rathtzy984@gmail.com</p>
+          <p><strong>Phone:</strong> 0882241146</p>
+          <p><strong>Telegram:</strong> 0882241146</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Contact us to pre-order your BIO-PLATE now. Redemption code valid for first use only.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
