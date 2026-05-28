@@ -27,6 +27,15 @@ body {
   gap: 14px;
 }
 
+.logo-image {
+  width: 56px;
+  height: 56px;
+  border-radius: 18px;
+  object-fit: contain;
+  background: rgba(255, 255, 255, 0.18);
+  padding: 6px;
+}
+
 .logo-mark {
   width: 56px;
   height: 56px;
@@ -106,6 +115,7 @@ body {
   background: #e9f5ea;
   border-radius: 28px;
   border: 1px solid #dbe9db;
+  
 }
 
 .plate-art {
